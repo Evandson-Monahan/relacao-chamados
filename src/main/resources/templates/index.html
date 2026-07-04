@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Relação de Chamados</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #2F8789; /* R:240 G:237 B:228 */
+            color: #004743; /* R:0 G:71 B:67 */
+        }
+        .card {
+            border: 2px solid #004743;
+            background-color: #F0EDE4;
+        }
+        .card-header {
+            background-color: #004743 !important; /* R:47 G:135 B:137 */
+            color: #FFFFFF !important;
+        }
+        .btn-custom {
+            background-color: #99FF00 !important;
+            color: #000 !important;font-weight: bold;
+            border: 2px solid #004743;
+            transition: background-color 0.2s;
+        }
+        .btn-custom:hover {
+            background-color: #004743;
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container mt-5">
+    <div class="card shadow">
+        <div class="card-header">
+            <h3 class="mb-0">Relação de Chamados por Setor</h3>
+        </div>
+        <div class="card-body">
+            <p>
+                Selecione o arquivo exportado do Movidesk.
+            </p>
+            <form method="post" action="/upload" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <input type="file" class="form-control" name="arquivo" accept=".xlsx">
+                </div>
+                <button type="submit" class="btn btn-custom">
+                    Processar Arquivo
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
